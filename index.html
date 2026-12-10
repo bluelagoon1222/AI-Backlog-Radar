@@ -427,5 +427,19 @@ function renderScreener(mode){
       <td>${u?`<a href="${u}" target="_blank" rel="noopener">${esc(r.end)}</a>`:esc(r.end)}</td></tr>`; }).join("") + "</tbody>";
 }
 </script>
+<!-- sj-tour: 사용법 안내 (공용 /tour/tour.js) -->
+<script>
+window.SJ_TOUR={key:'ai-backlog',
+pages:{main:{label:'AI 백로그 레이더',steps:[
+{sel:'#aggChips',k:'분류',h:'수주잔고 합계 — 분류 고르기',p:'하이퍼스케일러·네오클라우드·AI 소프트웨어·반도체·전력·서버 등 분류를 고르면 아래 차트와 분기 목록이 바뀝니다.'},
+{sel:'#s-agg .hero',k:'추이',h:'수주잔고 합계 추이',p:'분기 말 RPO(잔여이행의무, 수주잔고) 합계 차트와 최근 5개 분기 숫자입니다. 기업 수가 바뀌면 합계가 튀므로 같은 기업끼리 비교한 전분기 대비를 함께 봅니다.'},
+{sel:'#coTable',k:'기업',h:'기업별 수주잔고 · 일감 배수',p:'제목 칸을 눌러 정렬합니다. 행을 누르면 분기 추이 차트와 원본 SEC 공시 링크가 펼쳐집니다.',ul:['일감 배수 = 수주잔고 ÷ 최근 4개 분기 매출 (몇 년치 매출이 확보됐는지)','\'확정\'은 공시 원수치, \'추정\'은 계산값']},
+{sel:'#s-capex .hero',k:'CapEx',h:'하이퍼스케일러 설비투자',p:'CapEx(설비투자)는 수주잔고가 공급망 매출로 바뀌는 원천입니다. 현금흐름표의 유형자산 취득액(분기)입니다.'},
+{sel:'#scrChips',k:'스크리닝',h:'전체 상장사 증가율 상위',p:'SEC에 RPO를 공시한 전체 상장사를 전년 대비 · 전분기 대비 증가율 · 금액 순으로 바꿔 봅니다. ● 표시는 레이더 대상 기업입니다.'},
+{sel:'#s-def',k:'읽는 법',h:'데이터 읽는 법',p:'RPO·분기 매출·CapEx 계산 방식과 한계가 정리돼 있습니다.'}
+]}}};
+</script>
+<script src="/tour/tour.js?v=1" defer></script>
+<!-- /sj-tour -->
 </body>
 </html>
